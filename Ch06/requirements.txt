@@ -4,8 +4,8 @@
 # and every convolution runs there. The book's numbers were measured on an RTX 5070.
 
 numpy>=1.24
-pillow>=10.0             # decoding Imagenette and figure 6.3's photograph
-matplotlib>=3.7          # the harness notebook's figures
+pillow>=10.0             # decoding the Imagenette validation images
+matplotlib>=3.7          # the harness notebook's figure
 jupyterlab>=4.0          # to open experiment_harness.ipynb
 
 # CuPy, matched to your CUDA toolkit:
@@ -13,12 +13,11 @@ jupyterlab>=4.0          # to open experiment_harness.ipynb
 #   pip install cupy-cuda11x        (CUDA 11.x)
 # cupy-cuda12x
 #
-# PyTorch, for the cuDNN reference in tables 6.1 and 6.4, the exactness check, and
-# retraining (https://pytorch.org for the CUDA build that matches your driver):
-# torch
-#
-# Optional, for listing 6.11 (MPI). mpi4py needs an MPI runtime: Open MPI or MPICH
+# Optional, for listing 6.8 (MPI). mpi4py needs an MPI runtime: Open MPI or MPICH
 # on Linux and macOS; on Windows, impi_rt installs Intel MPI:
 #   pip install mpi4py
 #   pip install impi_rt             (Windows only)
 # mpi4py
+#
+# Optional, for test_listings.py, the maintainer check against the manuscript:
+# pytest
